@@ -1,0 +1,20 @@
+{
+  "name": "first-application",
+  "version": "1.0.0",
+  "description": "First Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antopriyono/First-Application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/antopriyono/First-Application/issues"
+  },
+  "homepage": "https://github.com/antopriyono/First-Application#readme"
+}
