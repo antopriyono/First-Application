@@ -23,10 +23,10 @@ jobs:
       # Step 3: Build Docker image
       - name: Build Docker image
         run: |
-          docker build -t ${{ secrets.DOCKER_USERNAME }}/first-Application:latest .
+          docker build -t ${{ secrets.DOCKER_USERNAME }}/first-application:latest .
 
       # Step 4: Push image ke Docker Hub
       - name: Push Docker image
         run: |
-          docker push ${{ secrets.DOCKER_USERNAME }}/first-Application:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/first-application:latest
 
